@@ -1,0 +1,2 @@
+# META dynamics=asymmetric rho_input=0.5350000000 rho_actual=0.5350000000 L=10000 ts=1000000 tf=1500000 skip=10 absorb_check=1000 job_id=60 seed=1240667875 accepted=0 survived=0 absorbed_early=1 meas_count=0 active_sum=0 u_sum=0.00000000000000000e+00 averaging=final_time_survival
+# k SUM_MM SUM_MA SUM_MU SUM_AA SUM_UU SUM_AU

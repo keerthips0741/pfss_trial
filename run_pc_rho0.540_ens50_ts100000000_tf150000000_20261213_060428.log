@@ -1,0 +1,22 @@
+============================================================
+PFSS asymmetric correlation run
+Profile               : pc
+Started               : 2026-12-13T06:04:28+0000
+Host                  : KPSOMNI5
+Working directory     : /mnt/c/Users/pskee/Research/pfss_vs
+L                     : 10000
+rho                   : 0.540
+ensembles attempted   : 50
+parallel workers      : 4
+ts / tf               : 100000000 / 150000000
+measurement sweeps    : 50000000
+measurement skip      : 10
+absorption check      : every 1000 sweeps
+base seed             : 1234667875
+source                : pfss_asym_corr_univ.c
+run directory         : /mnt/c/Users/pskee/Research/pfss_vs/run_corr_asymmetric_L10000_rho0.540000_ens50_20261213_060428
+final file            : /mnt/c/Users/pskee/Research/pfss_vs/FINAL_pfss_asymmetric_corr_L10000_rho0.540000_ens50_20261213_060428.dat
+============================================================
+Compiling...
+Compilation successful.
+Launching 50 independent realizations with at most 4 running...

@@ -1,0 +1,3 @@
+Starting ensemble=88 seed=1243467875 host=KPSOMNI5 time=2026-12-12T05:32:52+0000
+job_id=88 dynamics=asymmetric survived=0 absorbed_early=1 meas_count=0 rho_actual=0.5380000000 output=/mnt/c/Users/pskee/Research/pfss_vs/run_corr_asymmetric_L10000_rho0.538000_ens200_20261212_050812/chunks/chunk_000088.dat
+Finished ensemble=88 time=2026-12-12T05:32:57+0000
